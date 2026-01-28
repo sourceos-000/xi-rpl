@@ -1,0 +1,96 @@
+/* Global reset ringan */
+* {
+  box-sizing: border-box;
+}
+
+/* Body dengan background gambar */
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  /* Ganti URL gambar sesuai kebutuhan */
+  background-image: url("images/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* Centering container */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: "Open Sans", sans-serif;
+}
+
+/* Container utama (card style) */
+.container {
+  width: 90%;
+  max-width: 500px;
+
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 24px;
+  border: 10px solid #1f2937;
+  border-radius: 16px;
+
+  margin: 20px;
+
+  box-shadow: 8px 8px 0px 2px#1f2937;
+  -webkit-box-shadow: 8px 8px 0px 2px #1f2937;
+  -moz-box-shadow: 8px 8px 0px 2px #1f2937;
+}
+
+/* Heading */
+h1 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 32px;
+  text-align: center;
+  color: #1f2937;
+}
+
+h1 + h1 {
+  font-size: 20px;
+  font-weight: normal;
+  color: #6b7280;
+}
+
+/* Image */
+.profile {
+  width: 200px;
+  height: 200px;
+  display: block;
+  margin: 16px auto;
+  border-radius: 100px;
+}
+
+/* Text */
+p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #374151;
+}
+
+/* List */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Links */
+a {
+  display: inline-block;
+  margin-right: 12px;
+  margin-top: 12px;
+
+  text-decoration: none;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
